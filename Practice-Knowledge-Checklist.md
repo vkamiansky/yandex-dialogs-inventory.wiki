@@ -1,11 +1,6 @@
 Программа практики FirstLine Software май 2019.
 
-.NET Core SDK 2.2 + VS Code
-GitHub
-SourceTree
-Postman
-
-Web API
+Технологии: .NET Core SDK 2.2 + VS Code; GitHub; SourceTree; Postman
 
 - [ ] Создание проекта Web API
 - [ ] Сборка и локальный запуск Web API

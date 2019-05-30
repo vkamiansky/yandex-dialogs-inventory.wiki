@@ -1,4 +1,4 @@
-1. Создание контейнера vault (docker run --name vault -d -p 8200:8200 --cap-add=IPC_LOCK -e VAULT_ADDR='http://127.0.0.1:8200' -e 'VAULT_DEV_ROOT_TOKEN_ID=secret' vault)
+1. Создание контейнера vault `docker run --name vault -d -p 8200:8200 --cap-add=IPC_LOCK -e VAULT_ADDR='http://127.0.0.1:8200' -e 'VAULT_DEV_ROOT_TOKEN_ID=secret' vault`
 2. Войти в контейнер vault(docker exec -it <token> /bin/sh)
 3. Инициализация (vault operator init)
 4. Создание сетки alice_net (docker network create --driver bridge alice_net)

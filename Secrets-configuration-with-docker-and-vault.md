@@ -16,7 +16,13 @@
 
 ***
 В C# используя библиотеку VaultSharp можно реализовать чтение секрета:
-`IAuthMethodInfo authMethod = new TokenAuthMethodInfo("secret");
+`using VaultSharp;
+using VaultSharp.V1.AuthMethods;
+using VaultSharp.V1.AuthMethods.Token;
+using VaultSharp.V1.SecretsEngines;
+using VaultSharp.V1.Commons;
+
+IAuthMethodInfo authMethod = new TokenAuthMethodInfo("secret");
            
             var vaultClientSettings = new VaultClientSettings("http://172.18.0.2:8200", authMethod);
 

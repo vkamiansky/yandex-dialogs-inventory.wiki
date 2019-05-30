@@ -15,3 +15,13 @@
 * `docker run -itd --network=alice_net aliceinventory.dll -p 5000:5000`
 
 ***
+В C# используя библиотеку VaultSharp можно реализовать чтение секрета:
+`IAuthMethodInfo authMethod = new TokenAuthMethodInfo("secret");
+           
+            var vaultClientSettings = new VaultClientSettings("http://172.18.0.2:8200", authMethod);
+
+            IVaultClient vaultClient = new VaultClient(vaultClientSettings);
+
+            Secret<SecretData> kv2Secret = await vaultClient.V1.Secrets.KeyValue.V2.ReadSecretAsync("mail");
+
+            return "Server is working\n" + String.Join(";",kv2Secret.Data.Data.Values);`

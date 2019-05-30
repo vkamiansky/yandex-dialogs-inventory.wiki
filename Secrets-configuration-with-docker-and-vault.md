@@ -16,18 +16,19 @@
 
 ***
 В C# используя библиотеку VaultSharp можно реализовать чтение секрета:
-`using VaultSharp;
-using VaultSharp.V1.AuthMethods;
-using VaultSharp.V1.AuthMethods.Token;
-using VaultSharp.V1.SecretsEngines;
-using VaultSharp.V1.Commons;
+    
+      using VaultSharp;
+      using VaultSharp.V1.AuthMethods;
+      using VaultSharp.V1.AuthMethods.Token;
+      using VaultSharp.V1.SecretsEngines;
+      using VaultSharp.V1.Commons;
 
-IAuthMethodInfo authMethod = new TokenAuthMethodInfo("secret");
+     IAuthMethodInfo authMethod = new TokenAuthMethodInfo("secret");
            
-            var vaultClientSettings = new VaultClientSettings("http://172.18.0.2:8200", authMethod);
+     var vaultClientSettings = new VaultClientSettings("http://172.18.0.2:8200", authMethod);
 
-            IVaultClient vaultClient = new VaultClient(vaultClientSettings);
+     IVaultClient vaultClient = new VaultClient(vaultClientSettings);
 
-            Secret<SecretData> kv2Secret = await vaultClient.V1.Secrets.KeyValue.V2.ReadSecretAsync("mail");
+     Secret<SecretData> kv2Secret = await vaultClient.V1.Secrets.KeyValue.V2.ReadSecretAsync("mail");
 
-            return "Server is working\n" + String.Join(";",kv2Secret.Data.Data.Values);`
+     return "Server is working\n" + String.Join(";",kv2Secret.Data.Data.Values);`

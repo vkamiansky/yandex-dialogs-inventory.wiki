@@ -4,7 +4,7 @@
 `docker exec -it container_id /bin/sh`
 3. Добавление секрета
 * `vault secrets enable kv`
-* `# vault kv put kv/mail email=test1`
+* `vault kv put kv/mail email=test1`
 4. Создание сетки alice_net 
 `docker network create --driver bridge alice_net`
 5. Открытие настроек сети для нахождения IP по которому доступен vault 

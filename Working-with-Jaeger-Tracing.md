@@ -5,7 +5,7 @@ First of all, you should run docker container of _Jaeger_:
 After the previous step the _Jaeger_ UI interface is available on `http://localhost:16686`
 
 * Then add package of _Jaeger_ and _OpenTracing_ to the project via the following commands:
-`dotnet add package Jaeger`
+`dotnet add package Jaeger` and
 `dotnet add package OpenTracing.Contrib.NetCore`
 
 Afterwards, the simple service of Jaeger is available upon the following DI code:
